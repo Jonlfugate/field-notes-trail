@@ -1,5 +1,5 @@
 {
- "built": "2026-11-28 19:15",
+ "built": "2026-11-28 20:20",
  "kinds": [
   {
    "kind": "agate",
@@ -106,8 +106,20 @@
    "Best": 24,
    "Great": 104,
    "Good": 0,
+   "pinned": 24,
+   "bytes": 210275
+  },
+  {
+   "kind": "fluorite",
+   "name": "Fluorite",
+   "look": "Glassy cubes or coloured vein rock, most often purple, that a knife scratches.",
+   "file": "fluorite.json",
+   "cards": 81,
+   "Best": 23,
+   "Great": 58,
+   "Good": 0,
    "pinned": 0,
-   "bytes": 204563
+   "bytes": 157845
   },
   {
    "kind": "galena",
