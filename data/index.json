@@ -1,5 +1,5 @@
 {
- "built": "2026-11-28 18:30",
+ "built": "2026-11-28 19:15",
  "kinds": [
   {
    "kind": "agate",
@@ -23,7 +23,7 @@
    "Great": 2521,
    "Good": 4527,
    "pinned": 522,
-   "bytes": 8489595
+   "bytes": 8489603
   },
   {
    "kind": "aquamarine",
@@ -47,7 +47,7 @@
    "Great": 1019,
    "Good": 0,
    "pinned": 171,
-   "bytes": 1495534
+   "bytes": 1495542
   },
   {
    "kind": "beryl",
@@ -83,7 +83,7 @@
    "Great": 98,
    "Good": 7,
    "pinned": 0,
-   "bytes": 163306
+   "bytes": 163314
   },
   {
    "kind": "elbaite",
@@ -98,6 +98,18 @@
    "bytes": 2775562
   },
   {
+   "kind": "epidote",
+   "name": "Epidote",
+   "look": "Pistachio-green crystals in green-and-brown rock beside old mines; thulite is its pink cousin.",
+   "file": "epidote.json",
+   "cards": 128,
+   "Best": 24,
+   "Great": 104,
+   "Good": 0,
+   "pinned": 0,
+   "bytes": 204563
+  },
+  {
    "kind": "galena",
    "name": "Galena",
    "look": "Heavy, lead-grey, bright metallic pieces that break into little cubes with square corners; crystals (cubes, cuboctahedra) only in vugs.",
@@ -107,7 +119,7 @@
    "Great": 6,
    "Good": 1269,
    "pinned": 48,
-   "bytes": 2352542
+   "bytes": 2352550
   },
   {
    "kind": "grossular_andradite",
@@ -119,7 +131,7 @@
    "Great": 161,
    "Good": 0,
    "pinned": 27,
-   "bytes": 254061
+   "bytes": 254069
   },
   {
    "kind": "jade",
@@ -155,7 +167,7 @@
    "Great": 1391,
    "Good": 0,
    "pinned": 610,
-   "bytes": 2674532
+   "bytes": 2674540
   },
   {
    "kind": "muscovite",
@@ -179,7 +191,7 @@
    "Great": 399,
    "Good": 0,
    "pinned": 35,
-   "bytes": 794691
+   "bytes": 794715
   },
   {
    "kind": "native_silver",
@@ -360,7 +372,7 @@
    "Great": 243,
    "Good": 0,
    "pinned": 29,
-   "bytes": 510762
+   "bytes": 510834
   },
   {
    "kind": "star_garnet",
@@ -420,7 +432,7 @@
    "Great": 616,
    "Good": 0,
    "pinned": 28,
-   "bytes": 954814
+   "bytes": 954822
   },
   {
    "kind": "zeolite",
